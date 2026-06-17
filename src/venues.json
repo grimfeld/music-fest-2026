@@ -1,0 +1,220 @@
+[
+  {
+    "id": "swedish-institute",
+    "name": "Institut Suédois",
+    "lat": 48.85819879735518,
+    "lng": 2.3621507497150853,
+    "address": "11 Rue Payenne, 75003 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/72081-fete-de-la-musique-2026-a-l-institut-suedois-danses-de-midsommar-et-concerts-gratuits-au-programme",
+    "description": "Danses de Midsommar et concerts gratuits",
+    "sets": [
+      {
+        "act": "Danses et chants traditionnels menés par Eskelina",
+        "genre": "Traditionnelle",
+        "start": "2026-06-21T17:30:00+02:00",
+        "end": "2026-06-21T19:30:00+02:00"
+      },
+      {
+        "act": "Concert de Fågelle",
+        "genre": "Experimentale",
+        "start": "2026-06-21T19:30:00+02:00",
+        "end": "2026-06-21T20:20:00+02:00"
+      },
+      {
+        "act": "Concert de Sara Parkman",
+        "genre": "Folk",
+        "start": "2026-06-21T20:45:00+02:00",
+        "end": "2026-06-21T21:55:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "serbian-institute",
+    "name": "Institut Serbe",
+    "lat": 48.860920297614,
+    "lng": 2.3510061385551517,
+    "address": "123 Rue Saint-Martin, 75004 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/329595-fete-de-la-musique-2026-au-centre-culturel-de-serbie-a-paris-avec-petar-gojkovic-et-son-orchestre",
+    "description": "Concert de Petar Gojkovic et son orchestre",
+    "sets": [
+      {
+        "act": "Concert de Petar Gojkovic et son orchestre",
+        "genre": "Folk",
+        "start": "2026-06-21T19:30:00+02:00",
+        "end": "2026-06-21T22:00:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "irish-institute",
+    "name": "Centre Culturel Irlandais",
+    "lat": 48.84408823087672,
+    "lng": 2.3458612382357393,
+    "address": "5 Rue des Irlandais, 75005 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/72083-fete-de-la-musique-2026-a-paris-un-programme-pour-danser-au-centre-culturel-irlandais",
+    "description": "Soirée Irlandaise",
+    "sets": [
+      {
+        "act": "Bouzouki Craic",
+        "genre": "Folk irlandaise, grecque et chypriote",
+        "start": "2026-06-21T18:30:00+02:00",
+        "end": "2026-06-21T19:30:00+02:00"
+      },
+      {
+        "act": "Saltaire",
+        "genre": "Folk",
+        "start": "2026-06-21T19:30:00+02:00",
+        "end": "2026-06-21T20:30:00+02:00"
+      },
+      {
+        "act": "Bronagh Gallagher",
+        "genre": "Soul",
+        "start": "2026-06-21T20:30:00+02:00",
+        "end": "2026-06-21T22:00:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "rue-dieu",
+    "name": "Brass Band Rue Dieu",
+    "lat": 48.87038348347246,
+    "lng": 2.364690650740171,
+    "address": "Rue Dieu, 75011 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/345981-fete-de-la-musique-2026-cette-fanfare-anime-les-bords-du-canal-saint-martin-toute-la-soiree",
+    "description": "Fanfare sur le canal Saint-Martin",
+    "sets": [
+      {
+        "act": "Fanfare animée les bords du canal Saint-Martin toute la soirée",
+        "genre": "Brass band, jazz, pop, variétés françaises, balkans, latino, techno",
+        "start": "2026-06-21T19:00:00+02:00",
+        "end": "2026-06-22T00:00:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "open-air-st-martin",
+    "name": "Open Air St-Martin",
+    "lat": 48.87233843085597,
+    "lng": 2.3639671302054146,
+    "address": "77 Quai de Valmy, 75010 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/144320-fete-de-la-musique-2026-a-paris-un-open-air-electro-au-bord-du-canal-saint-martin",
+    "description": "Open Air Electro au bord du canal Saint-Martin",
+    "sets": [
+      {
+        "act": "Open Air Electro au bord du canal Saint-Martin",
+        "genre": "Electro",
+        "start": "2026-06-21T17:00:00+02:00",
+        "end": "2026-06-22T00:00:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "acid-arab",
+    "name": "Acid Arab",
+    "lat": 48.86418678323144,
+    "lng": 2.3726660247979914,
+    "address": "Rue Ternaux, 75011 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/346789-fete-de-la-musique-2026-un-open-air-avec-acid-arab-dans-une-petite-rue-du-11e-a-paris",
+    "description": "Open Air avec Acid Arab",
+    "sets": [
+      {
+        "act": "Acid Arab, Upsilone, Lizy",
+        "genre": "Electro, Techno, House",
+        "start": "2026-06-21T19:00:00+02:00",
+        "end": "2026-06-21T22:00:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "japanese-drums",
+    "name": "Tambours Japonais",
+    "lat": 48.85397459093455,
+    "lng": 2.369501867876275,
+    "address": "Place de la Bastille, 75011 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/63341-fete-de-la-musique-2026-a-paris-un-concert-insolite-de-tambours-japonais-a-bastille",
+    "description": "Concert insolite de tambours japonais",
+    "sets": [
+      {
+        "act": "Concert insolite de tambours japonais",
+        "genre": "Tambours japonais",
+        "start": "2026-06-21T15:00:00+02:00",
+        "end": "2026-06-21T16:00:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "supersonic",
+    "name": "Supersonic",
+    "lat": 48.8503093384019,
+    "lng": 2.369693784692709,
+    "address": "9 Rue Biscornet, 75012 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/329666-fete-la-musique-2026-le-supersonic-rend-hommage-aux-grands-noms-du-rock-et-de-la-pop",
+    "description": "Concert de rock et de pop",
+    "sets": [
+      {
+        "act": "Concert de rock et de pop",
+        "genre": "Rock, Pop",
+        "start": "2026-06-21T19:00:00+02:00",
+        "end": "2026-06-21T23:00:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "brazilian-drums",
+    "name": "Brazilian Drums",
+    "lat": 48.88345847188867,
+    "lng": 2.3695822586798863,
+    "address": "Rotonde Stalingrad, 75010 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/346643-fete-de-la-musique-2026-a-paris-percussions-bresiliennes-a-la-rotonde-stalingrad",
+    "description": "Percussions brésiliennes à la Rotonde Stalingrad",
+    "sets": [
+      {
+        "act": "Yolande do Brasil",
+        "genre": "Percussions brésiliennes",
+        "start": "2026-06-21T16:00:00+02:00",
+        "end": "2026-06-21T23:30:00+02:00"
+      }
+    ]
+  },
+  {
+    "id": "royal-gardens",
+    "name": "Jazz aux Jardins du Palais-Royal",
+    "lat": 48.86500872684022,
+    "lng": 2.337799703162484,
+    "address": "Jardins du Palais-Royal, 75001 Paris",
+    "link": "https://www.sortiraparis.com/actualites/fete-de-la-musique/articles/53447-fete-de-la-musique-2026-a-paris-les-jardins-du-palais-royal-mettent-le-jazz-a-l-honneur",
+    "description": "Jazz aux Jardins du Palais-Royal",
+    "sets": [
+      {
+        "act": "Les Musiciens du métro",
+        "genre": "Jazz",
+        "start": "2026-06-21T13:15:00+02:00",
+        "end": "2026-06-21T14:15:00+02:00"
+      },
+      {
+        "act": "Conservatoire régional de Paris – Ida Rubinstein",
+        "genre": "Jazz",
+        "start": "2026-06-21T14:30:00+02:00",
+        "end": "2026-06-21T15:45:00+02:00"
+      },
+      {
+        "act": "Bal swing",
+        "genre": "Swing",
+        "start": "2026-06-21T15:45:00+02:00",
+        "end": "2026-06-21T17:30:00+02:00"
+      },
+      {
+        "act": "Quartet swing Dry Bayou",
+        "genre": "Jazz",
+        "start": "2026-06-21T18:30:00+02:00",
+        "end": "2026-06-21T19:30:00+02:00"
+      },
+      {
+        "act": "Concert gratuit de Thomas Dutronc",
+        "genre": "Jazz",
+        "start": "2026-06-21T20:30:00+02:00",
+        "end": "2026-06-21T21:30:00+02:00"
+      }
+    ]
+  }
+]
